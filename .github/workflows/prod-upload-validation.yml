@@ -91,3 +91,4 @@ jobs:
             scripts/prod-validation/shots/
             scripts/prod-validation/validate-results.json
           if-no-files-found: ignore
+          retention-days: 7
