@@ -48,6 +48,7 @@ jobs:
           name: usage-digest-${{ github.run_id }}
           path: ${{ env.BODY_PATH }}
           if-no-files-found: error
+          retention-days: 7
 
       - name: Send Resend email
         env:
@@ -69,4 +70,4 @@ jobs:
           name: usage-digest-receipt-${{ github.run_id }}
           path: ${{ env.RECEIPT_PATH }}
           if-no-files-found: ignore
-          retention-days: 90
+          retention-days: 7
