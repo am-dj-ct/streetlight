@@ -85,4 +85,4 @@ jobs:
             verify-manifest.json
             verify-artifacts/
           if-no-files-found: ignore
-          retention-days: 14
+          retention-days: ${{ github.event_name == 'pull_request' && 3 || 7 }}

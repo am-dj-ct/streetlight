@@ -67,6 +67,7 @@ jobs:
           name: resource-review-${{ github.run_id }}
           path: ${{ env.REPORT_PATH }}
           if-no-files-found: error
+          retention-days: 7
 
       - name: Build review checklist
         if: steps.cadence.outputs.should_run == 'true'
@@ -130,4 +131,4 @@ jobs:
           name: resource-review-receipt-${{ github.run_id }}
           path: ${{ env.RECEIPT_PATH }}
           if-no-files-found: ignore
-          retention-days: 90
+          retention-days: 7
